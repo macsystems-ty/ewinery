@@ -1,0 +1,24 @@
+RewriteEngine On
+
+# REMOVE TRAILING SLASH
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_URI} (.+)/$
+RewriteRule ^ %1 [L,R=301]
+
+# DO NOT REWRITE REAL FILES OR FOLDERS
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# MAIN CONTENT ROUTER
+RewriteRule ^([a-zA-Z0-9_-]+)$ content.php?u=$1 [QSA,L]
+
+# VERIFY ROUTE
+RewriteRule ^verify/([a-zA-Z0-9_-]+)$ verify.php?token=$1 [QSA,L]
+
+# CACHE STATIC FILES
+<FilesMatch "\.(flv|gif|jpg|jpeg|png|ico|swf|css|js|mp4|woff|woff2)$">
+    Header set Cache-Control "max-age=2592000, public"
+</FilesMatch>
+
+# OPTIONAL SECURITY
+Options -Indexes

@@ -1,0 +1,13 @@
+RewriteEngine On
+
+RewriteRule ^([a-zA-z_-]+)$ content.php?u=/$1  [QSA,L] [R=301]
+
+RewriteRule ^verify/([a-zA-z0-9_-]+)$ verify.php?token=/$1 [NC] [R=301]
+
+##ErrorDocument 404 https://
+
+<FilesMatch ".(flv|gif|jpg|jpeg|png|ico|swf|css|js|mp4)$">
+
+Header set Cache-Control "max-age=2592000"
+
+</FilesMatch>

@@ -21,6 +21,12 @@ $page_title = $page_title ?? 'Dashboard';
     <meta http-equiv="x-ua-compatible" content="ie=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
+<!-- Jquery Js -->
+ <script
+  src="https://code.jquery.com/jquery-3.7.1.min.js"
+  integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+  crossorigin="anonymous">
+</script>
     <meta name="description"
           content="Ewinery Premium Wine & Drinks Ecommerce Admin Dashboard">
 
@@ -123,7 +129,40 @@ $page_title = $page_title ?? 'Dashboard';
     *===========================-->
     <link href="https://fonts.googleapis.com/css?family=Montserrat:100,200,300,400,500,600,700,800,900"
           rel="stylesheet">
+          <!--=========================*
+              DataTables CSS
+    *===========================-->
+          <link rel="stylesheet"
+      href="https://cdn.datatables.net/1.13.8/css/dataTables.bootstrap4.min.css">
 
+      <!--=========================*
+              Summernote CSS
+    *===========================-->
+      <link href="https://cdn.jsdelivr.net/npm/summernote@0.8.20/dist/summernote-bs4.min.css"
+      rel="stylesheet">
+
+      <!--=========================*
+              Select2 CSS
+    *===========================-->
+      <link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css"
+      rel="stylesheet" />
+<style>
+
+.vz_navbar{
+    width: 110px !important;
+}
+
+.main_content{
+    margin-left: 110px !important;
+    width: calc(100% - 110px) !important;
+}
+
+.vz_main_header{
+    /*width: calc(100% - 110px) !important;
+    left: 110px !important;*/
+}
+
+</style>
 </head>
 
 <body>
@@ -180,7 +219,16 @@ $page_title = $page_title ?? 'Dashboard';
 
                             </a>
                         </li>
+                        <li>
+                            <a class="nav-link text-center"
+                            href="brands">
 
+                                <i class="feather ft-award"></i>
+
+                                <span>Brands</span>
+
+                            </a>
+                        </li>
                         <li>
                             <a class="nav-link text-center"
                                href="orders">
@@ -259,79 +307,6 @@ $page_title = $page_title ?? 'Dashboard';
                         </li>
 
                     </ul>
-
-                    <div class="sidebar_content">
-
-                        <div class="vz_sidebar_link dashboard active">
-
-                            <ul class="nav vz_inner_nav">
-
-                                <li class="nav-item menu_title">
-                                    <label>
-                                        Ewinery Management
-                                    </label>
-                                </li>
-
-                                <li class="nav-item">
-                                    <a href="dashboard"
-                                       class="nav-link">
-
-                                        <i class="feather ft-activity mr-2"></i>
-
-                                        Dashboard Overview
-
-                                    </a>
-                                </li>
-
-                                <li class="nav-item">
-                                    <a href="orders"
-                                       class="nav-link">
-
-                                        <i class="feather ft-truck mr-2"></i>
-
-                                        Delivery Tracking
-
-                                    </a>
-                                </li>
-
-                                <li class="nav-item">
-                                    <a href="invoices"
-                                       class="nav-link">
-
-                                        <i class="feather ft-file-text mr-2"></i>
-
-                                        Invoices
-
-                                    </a>
-                                </li>
-
-                                <li class="nav-item">
-                                    <a href="banners"
-                                       class="nav-link">
-
-                                        <i class="feather ft-image mr-2"></i>
-
-                                        Promotional Banners
-
-                                    </a>
-                                </li>
-
-                                <li class="nav-item">
-                                    <a href="admins"
-                                       class="nav-link">
-
-                                        <i class="feather ft-user-check mr-2"></i>
-
-                                        Admin Managers
-
-                                    </a>
-                                </li>
-
-                            </ul>
-
-                        </div>
-
-                    </div>
 
                 </div>
 
@@ -582,7 +557,7 @@ $page_title = $page_title ?? 'Dashboard';
         </div>
 
     </header>
-
+<div class="main_content">
     <!--=========================*
                End Header
    *===========================-->

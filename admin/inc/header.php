@@ -272,6 +272,16 @@ $page_title = $page_title ?? 'Dashboard';
 
                             </a>
                         </li>
+                        <li>
+                            <a class="nav-link text-center"
+                            href="notifications">
+
+                                <i class="feather ft-bell"></i>
+
+                                <span>Notifications</span>
+
+                            </a>
+                        </li>
 
                         <li>
                             <a class="nav-link text-center"
@@ -291,6 +301,16 @@ $page_title = $page_title ?? 'Dashboard';
                                 <i class="feather ft-bar-chart-2"></i>
 
                                 <span>Analytics</span>
+
+                            </a>
+                        </li>
+                        <li>
+                            <a class="nav-link text-center"
+                            href="delivery-management">
+
+                                <i class="feather ft-truck"></i>
+
+                                <span>Deliveries</span>
 
                             </a>
                         </li>
